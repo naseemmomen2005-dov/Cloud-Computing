@@ -1,2 +1,3 @@
 name:naseem - major:cyber security
 qualifiation:student
+University of Science and Technology
